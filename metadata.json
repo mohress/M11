@@ -1,0 +1,6 @@
+{
+  "name": "إطار عزل الحسابات والبيئات المتعددة",
+  "description": "نظام متكامل لمحاكاة وإدارة بيئات التصفح المتعددة والمعزولة (Multi-Profile Android Browser) وحقن بروتوكولات الحماية المتقدمة وتصدير كود Kotlin والـ Javascript الجاهز للإنتاج لعام 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
